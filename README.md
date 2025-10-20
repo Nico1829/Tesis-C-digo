@@ -4,7 +4,7 @@ py -3.12 -m venv .venv
 # 2) Activarlo 
 call .\.venv\Scripts\activate.bat
 
-# 3) Actualizar pip dentro del venv (aquí SÍ tienes permisos)
+# 3) Actualizar pip dentro del venv 
 python -m pip install --upgrade pip
 
 # 4) Instalar lo que necesitas
